@@ -16,7 +16,7 @@
 ### Preview
 
 <!-- Replace paths below with actual files committed to your repository -->
-![Cobalt & Blood-Rust Carved Eye Backdrop](Gemini_Generated_Image_5s70005s70005s70.jpeg)
+![Cobalt & Blood-Rust Carved Eye Backdrop](Assets/Images/Gemini_Generated_Image_5s70005s70005s70.jpeg)
 
 <details>
 <summary><strong>Optional: Animated Capture &amp; Alternate Shader Studies</strong></summary>
