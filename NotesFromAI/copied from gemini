@@ -1,0 +1,80 @@
+copied from gemini
+
+notes. alright now that you maybe ahave scientific mind, lets  idiate a new game ive been meditating on. notes:: 
+
+
+
+ideatatio n
+
+zilog
+
+blood
+wmilk and sky
+
+theeree three       
+
+coag, viscottyt , doesnt mater delata 
+
+sahder
+shader is a computer
+install it with primitives  computer routines that
+makea vailable a way to compress the main blood drip
+
+feather
+ink drip
+actions to calculate with the in the shader
+make avalibik an interface with lets say three varaiablaltioantions 
+vsicosoiity , coagulation, 
+
+a thread, feather, ink drip , a thread she squesses the  drip piecker end urethra
+goose quill, 
+
+viscotuty, coagulation, dealta
+
+goose quill as uif ink, thread as if honeyt with aquafobrwasa
+
+aqua fabwaaa. is it possible to model some shit rolling down hill, to become a slim aqua fiabawqa anf then the factory drips again
+
+
+ultimatley the goal
+
+the creative directin that rells completeness of the 
+unlike intransitive but I mean maybe. different take. 
+
+if we could make a shader file that had this interface of knobs and we tweeked it just eright 
+so that the sotry of blood, or milk or honey or ink could be or whatever could be modeled under a compression. 
+farfetched. but like thats the failure. thats the terminal state the ultimate goal of this project. it will never be. it will always fail yeah thaths fine. 
+until then just make an interface in a shader that can grant us a synthesizer kinda. a synth that helps us write stories of shit rolling down hill. 
+
+
+and by shit rolling down hill we mean some liquid dripping that models
+ping pong
+some harmonic. big fish little fish but in simple drips of 'water'. 
+
+so mxx what  would , without devising a shader, what would you decide awas  an approriate inter, the set of knobs to tweeak to make a difference of harmonic story
+
+yes its like a  ice cube for us. we are trying an adjacent format. de novo. 
+
+so we figure if the blodd honey is running down a thread, what variable tweaks could mutate  it to
+
+we thought somehow maybe a shader could use an interface that controled the 'viscocity' , the coagulation, and some time-delta on the factory, the spawning of the ink drip or whatever it is. also we though maybe it could leavea slime trail on the thread and we could call that 'aqauafabwai' or  how ever you spell it. like it leaves little mini droplets as it falls down thte threadwhich acts a kinda like  covanlent bonds and increases local inertia and bloop it merges suddely and then has more than enought inertia and 8 and skates down the pole. 
+
+
+
+
+
+
+echo "# zilog-pallete-story" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/RileyTempest/zilog-pallete-story.git
+git push -u origin main
+
+well I cant help it "" The stippled, woodcut/halftone texture"" lets make a new shader that can do halftone dithering and simulate  a wood texture stippled thing from the shader applied to only a solid color for now. then we can add these effects later to the bg. ""That bright red doorway and horizon could fight with a red-palette drip shader if the drips sit directly over the brightest red zone."" we would expect from you that most of the drips would cross over cobalt blue but if a drop occasionally fell 'behind' a blotch of red that could add some unrequired anticipation if the reds were the same color. its not a huge mater though. ""crosshatched/engraved grain"" yeah we need to emulate this stuff in a shader so that it can att texture to  to a solid color. ""without a calm lane."" okay so lets make this shader know the image as or itself as symmetrical. we can add a calm lane  by adding some padding that situates in the middle lane. maybe we can adjust where it falls like maybe we want it a a vertical third of the image. what would be a good aspect ration for emphasizing the third as a calm lane? anyway so it will be a mirrored symmetrical shader that has a little bounds. we can also make it a mask kinda thing in the shape od a venosixssa diagram. rouekekey. whats it called? roishack. ink blot pattern like butterfly wings can make a cool demon face hehe in the texture. okay now this is coming together. mxx, this is a a whole lote to take in take in. try your hand at the shader. you can generate a gradient or somethign to stand in for the bg image. and we will make the image later . to answer you quesytion "" eye high up like a carved lintel/statue looking down over a darker drop channel, or a larger sculpted"" that. but just keep in your mind for now. lets make the shader first with the fragment of what the  bg image might be. 
+
+
+
+
+
