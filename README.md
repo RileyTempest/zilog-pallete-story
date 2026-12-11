@@ -1,7 +1,11 @@
 # `zilog` — Drip Thread Synth
 
-> **A developer-tuned modular liquid-story synthesizer running on a 1D vertical drop-track.**  
-> Mass moves between conserved states—`reservoir`, `beads`, `film`, `scab`, and `pool`—while a lofi crimson shader renders over a sculpted cobalt-and-bloodrust stone backdrop[cite: 1, 2, 4, 6].
+> **Zilog is a minimalistic game idea.**  
+> A Prototype. run drip stories in the python scripts to understand how to use the shader parameters. 
+> Zilog is a collection of stories rendered in shader code.
+> Eventually the player will need to identify the story by intuition. 
+> Mass moves between conserved states—`reservoir`, `beads`, `film`, `scab`, and `pool`. All to aid in creating convincing 'actors' for a simple story. 
+> The only thing to observe is the pixel-drips. Which style of action gives away the story?
 
 ---
 

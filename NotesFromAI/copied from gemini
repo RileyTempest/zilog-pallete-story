@@ -61,7 +61,7 @@ we thought somehow maybe a shader could use an interface that controled the 'vis
 
 
 
-
+T2k4z!ggFIUh
 
 
 echo "# zilog-pallete-story" >> README.md
@@ -73,6 +73,12 @@ git remote add origin https://github.com/RileyTempest/zilog-pallete-story.git
 git push -u origin main
 
 well I cant help it "" The stippled, woodcut/halftone texture"" lets make a new shader that can do halftone dithering and simulate  a wood texture stippled thing from the shader applied to only a solid color for now. then we can add these effects later to the bg. ""That bright red doorway and horizon could fight with a red-palette drip shader if the drips sit directly over the brightest red zone."" we would expect from you that most of the drips would cross over cobalt blue but if a drop occasionally fell 'behind' a blotch of red that could add some unrequired anticipation if the reds were the same color. its not a huge mater though. ""crosshatched/engraved grain"" yeah we need to emulate this stuff in a shader so that it can att texture to  to a solid color. ""without a calm lane."" okay so lets make this shader know the image as or itself as symmetrical. we can add a calm lane  by adding some padding that situates in the middle lane. maybe we can adjust where it falls like maybe we want it a a vertical third of the image. what would be a good aspect ration for emphasizing the third as a calm lane? anyway so it will be a mirrored symmetrical shader that has a little bounds. we can also make it a mask kinda thing in the shape od a venosixssa diagram. rouekekey. whats it called? roishack. ink blot pattern like butterfly wings can make a cool demon face hehe in the texture. okay now this is coming together. mxx, this is a a whole lote to take in take in. try your hand at the shader. you can generate a gradient or somethign to stand in for the bg image. and we will make the image later . to answer you quesytion "" eye high up like a carved lintel/statue looking down over a darker drop channel, or a larger sculpted"" that. but just keep in your mind for now. lets make the shader first with the fragment of what the  bg image might be. 
+
+git remote add origin https://github.com/RileyTempest/zilog-pallete-story
+
+git remote add origin https://github.com/YOUR_USERNAME/lets-test-zilog-001.git
+
+git push -u origin master
 
 
 
